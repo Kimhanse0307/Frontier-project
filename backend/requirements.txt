@@ -1,0 +1,37 @@
+# --- Core Web ---
+Flask==3.0.3
+Flask-Cors==4.0.0
+python-dotenv==1.0.1
+pykrx
+google-generativeai==0.7.2
+
+
+# --- HTTP / Parsing ---
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# --- Data & Math ---
+numpy==1.26.4
+pandas==2.2.1
+pytz==2024.1
+python-dateutil==2.9.0.post0
+
+# --- Portfolio Optimization ---
+PyPortfolioOpt==1.5.6
+
+# --- Utilities ---
+typing_extensions==4.9.0
+soupsieve==2.5
+certifi==2024.8.30
+charset-normalizer==3.3.2
+urllib3==2.1.0
+idna==3.4
+six==1.16.0
+
+# --- Flask Dependencies (auto but pinned safe versions) ---
+Werkzeug==3.0.1
+Jinja2==3.1.2
+MarkupSafe==2.1.5
+itsdangerous==2.1.2
+click==8.1.7
+colorama==0.4.6
