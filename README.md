@@ -13,7 +13,7 @@
 ## 구조
 
 ```mermaid
-flowchart LR
+flowchart TD
     U[사용자] --> F[Next.js<br/>frontend]
     F --> B[Flask API<br/>backend]
     B --> P[pykrx · 네이버 금융<br/>주가와 뉴스]
